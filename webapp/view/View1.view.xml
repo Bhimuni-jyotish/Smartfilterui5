@@ -1,0 +1,28 @@
+<mvc:View controllerName="smarttabledemo.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns:smartTable="sap.ui.comp.smarttable"
+    xmlns:smartFilterBar="sap.ui.comp.smartfilterbar"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+        <smartFilterBar:SmartFilterBar id="smartFilterBar"
+		entitySet="Product_Sales_for_1997" persistencyKey="SmartTablePKey" />
+
+        <smartTable:SmartTable
+                            id="smartTable_ResponsiveTable"
+                            smartFilterId="smartFilterBar"
+                            tableType="ResponsiveTable"
+                            editable="false"
+                            entitySet="Product_Sales_for_1997"
+                            header="Employee Details"
+                            useVariantManagement="true"
+                            useTablePersonalisation="true"
+                            showRowCount="true"
+                            useExportToExcel="true"
+                            enableAutoBinding="true"
+                            persistencyKey="SmartTablePKey">
+                        </smartTable:SmartTable>
+
+        </content>
+    </Page>
+</mvc:View>
